@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Shoe Rack</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #fff;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-family: 'Impact', sans-serif;
+            font-size: 3em;
+            background: linear-gradient(to right, #8B0000, #FF0000);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 0;
+        }
+        .description {
+            font-size: 1.2em;
+            margin-top: 10px;
+            color: #666;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #FF0000;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        .brand-section {
+            margin-bottom: 40px;
+        }
+        .brand-title {
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #FF0000;
+            padding-bottom: 10px;
+        }
+        .shoes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .shoe {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            width: 250px;
+            text-align: center;
+            padding: 15px;
+        }
+        .shoe img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .shoe h3 {
+            margin: 10px 0;
+        }
+        .shoe p {
+            color: #888;
+        }
+        .price {
+            font-weight: bold;
+            color: #FF0000;
+        }
+        button {
+            background-color: #FF0000;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #8B0000;
+        }
+        .contact-section {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+        .contact-section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #FF0000;
+            padding-bottom: 10px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        label {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, textarea {
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        textarea {
+            height: 100px;
+        }
+        .contact-info {
+            text-align: center;
+            margin-top: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #fff;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>The Shoe Rack</h1>
+        <p class="description">Trendy, Comfy and Affordable</p>
+    </header>
+
+    <nav>
+        <a href="#nike">Nike</a>
+        <a href="#new-balance">New Balance</a>
+        <a href="#charles-keith">Charles & Keith</a>
+        <a href="#adidas">Adidas</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <div class="container">
+        <section id="nike" class="brand-section">
+            <h2 class="brand-title">Nike</h2>
+            <div class="shoes">
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=250&h=200&fit=crop" alt="Nike Air Max">
+                    <h3>Nike Air Max 270</h3>
+                    <p>Comfortable running shoes with style.</p>
+                    <p class="price">₱6,600</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=250&h=200&fit=crop" alt="Nike React">
+                    <h3>Nike React Element 55</h3>
+                    <p>Trendy sneakers for everyday wear.</p>
+                    <p class="price">₱7,130</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=250&h=200&fit=crop" alt="Nike Dunk">
+                    <h3>Nike Dunk Low</h3>
+                    <p>Classic and affordable retro style.</p>
+                    <p class="price">₱5,100</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="new-balance" class="brand-section">
+            <h2 class="brand-title">New Balance</h2>
+            <div class="shoes">
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=250&h=200&fit=crop" alt="New Balance 574">
+                    <h3>New Balance 574</h3>
+                    <p>Iconic comfort for casual outings.</p>
+                    <p class="price">₱6,780</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=250&h=200&fit=crop" alt="New Balance Fresh Foam">
+                    <h3>New Balance Fresh Foam 1080</h3>
+                    <p>Premium cushioning for runners.</p>
+                    <p class="price">₱4,150</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=250&h=200&fit=crop" alt="New Balance 327">
+                    <h3>New Balance 327</h3>
+                    <p>Retro vibes with modern comfort.</p>
+                    <p class="price">₱7,790</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="charles-keith" class="brand-section">
+            <h2 class="brand-title">Charles & Keith</h2>
+            <div class="shoes">
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=250&h=200&fit=crop" alt="Charles & Keith Heels">
+                    <h3>Charles & Keith Block Heels</h3>
+                    <p>Elegant and comfy for office wear.</p>
+                    <p class="price">₱70</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1?w=250&h=200&fit=crop" alt="Charles & Keith Flats">
+                    <h3>Charles & Keith Ballet Flats</h3>
+                    <p>Trendy flats for all-day comfort.</p>
+                    <p class="price">₱50</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=250&h=200&fit=crop" alt="Charles & Keith Boots">
+                    <h3>Charles & Keith Ankle Boots</h3>
+                    <p>Stylish boots with affordable pricing.</p>
+                    <p class="price">₱85</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="adidas" class="brand-section">
+            <h2 class="brand-title">Adidas</h2>
+            <div class="shoes">
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=250&h=200&fit=crop" alt="Adidas Stan Smith">
+                    <h3>Adidas Stan Smith</h3>
+                    <p>Timeless sneakers for any occasion.</p>
+                    <p class="price">₱75</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=250&h=200&fit=crop" alt="Adidas Ultraboost">
+                    <h3>Adidas Ultraboost 22</h3>
+                    <p>High-performance running shoes.</p>
+                    <p class="price">₱180</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="shoe">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=250&h=200&fit=crop" alt="Adidas NMD">
+                    <h3>Adidas NMD R1</h3>
+                    <p>Trendy urban style with comfort.</p>
+                    <p class="price">₱110</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Contact Us</h2>
+            <form action="file:///C:/Users/Darrel/Desktop/rei/feedback%20tsr.html" target="_blank">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <p><strong>Address:</strong> SM CITY Grand Central, Grace Park East, Caloocan City, M.P. 1408</p>
+                <p><strong>Phone:</strong> (992) 518-3815</p>
+                <p><strong>Email:</strong> reikhim@theshoerack.com</p>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2025 The Shoe Rack. All rights reserved.</p>
+    </footer>
+</body>
+</html>
